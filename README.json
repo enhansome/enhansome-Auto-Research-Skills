@@ -8,7 +8,7 @@
             {
               "node_type": "item",
               "title": "🏆 社会科学第一 · brycewang-stanford/Auto-Empirical-Research-Skills",
-              "description": "~5.1k ⭐ · 🧩 已收录 社科实证研究首选技能库：覆盖 8 大社会科学学科，自带 1,100+ 个经过基准测试与安全审计的实证研究技能，外加一张涵盖 119 个仓库、23,000+ 个技能的精选地图；从识别策略、数据清洗到回归表格与可复现论文全流程。搭配 ，可直接让智能体在 Stata 中跑 DiD / IV / RDD。收录于 。",
+              "description": "~5.3k ⭐ · 🧩 已收录 社科实证研究首选技能库：覆盖 8 大社会科学学科，自带 1,100+ 个经过基准测试与安全审计的实证研究技能，外加一张涵盖 119 个仓库、23,000+ 个技能的精选地图；从识别策略、数据清洗到回归表格与可复现论文全流程。搭配 ，可直接让智能体在 Stata 中跑 DiD / IV / RDD。收录于 。",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -17,11 +17,11 @@
                 "id": 1200204014,
                 "language": "Stata",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T12:14:14Z",
+                "last_commit": "2026-11-30T16:20:16Z",
                 "open_issues": 2,
                 "owner": "brycewang-stanford",
                 "repo": "Auto-Empirical-Research-Skills",
-                "stars": 5198,
+                "stars": 5367,
                 "topics": [
                   "academic-research",
                   "agent-skills",
@@ -47,7 +47,7 @@
             {
               "node_type": "item",
               "title": "Imbad0202/academic-research-skills",
-              "description": "~58.2k ⭐ · 🧩 已收录 面向 Claude Code 的学术研究技能集 —— 完整的 research → write → review → revise → finalize 流水线，覆盖文献综述与同行评审。收录于 。",
+              "description": "~59.1k ⭐ · 🧩 已收录 面向 Claude Code 的学术研究技能集 —— 完整的 research → write → review → revise → finalize 流水线，覆盖文献综述与同行评审。收录于 。",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -56,11 +56,11 @@
                 "id": 1167300963,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T15:05:01Z",
-                "open_issues": 54,
+                "last_commit": "2026-11-30T07:44:42Z",
+                "open_issues": 59,
                 "owner": "Imbad0202",
                 "repo": "academic-research-skills",
-                "stars": 59019,
+                "stars": 59184,
                 "topics": [
                   "academic-pipeline",
                   "academic-writing",
@@ -83,12 +83,12 @@
       "title": "🧰 助研团的工具箱"
     },
     {
-      "description": "按 GitHub star 数排名的前 20 个已收录仓库，由 每周自动刷新（最近：2026-11-23）。完整榜单见 STARS.md。\n工具箱里有什么？ 一个社区精选的自动化研究中心 —— 收纳可复用技能（skills）、端到端系统（systems）、领域科学智能体、评测基准（benchmarks）、以及精选清单（lists），打包好让编码智能体（Claude Code、Codex、OpenClaw 及任意 LLM agent）直接调用。6,089 个 skills、分布在 110 个仓库中，以 git 子模块（浅克隆）形式收录，分别放在 、、、 四个目录，一次克隆即可拿到整套工具箱。\n📊 实时排名见 STARS.md —— 由 GitHub Action 每周自动刷新。🧭 候选收录与筛选标准见 CURATION.md：里面记录了通过 registry/GitHub 调研发现的候选 skills、评审标准与安全检查清单。🗺️ 想了解整个自动化科研生态的全景，以及本仓库四个目录的划分逻辑，见 docs/landscape-2026.md（领域地图）。🧰 新手入门： 先看 catalog/STARTER-KITS.md，12 个科研阶段各 5 个有深度、过安全闸、互不重名的技能，可一键安装；近期领域变化见 2026 Q3 更新。🛠️ 维护者提交前建议运行 （或 中列出的等价命令）。 会先初始化顶层子模块，再尽力初始化上游仓库声明过的嵌套子模块，避免单个上游嵌套映射问题阻塞整个 checkout。⚠️ 不建议把所有 子模块一次性装进同一个 agent profile：不同集合里有不少同名但内容不同的技能，按名称解析时胜出者可能不确定。组合安装前请看 ，或启动本地静态服务后打开 。",
+      "description": "按 GitHub star 数排名的前 20 个已收录仓库，由 每周自动刷新（最近：2026-11-30）。完整榜单见 STARS.md。\n工具箱里有什么？ 一个社区精选的自动化研究中心 —— 收纳可复用技能（skills）、端到端系统（systems）、领域科学智能体、评测基准（benchmarks）、以及精选清单（lists），打包好让编码智能体（Claude Code、Codex、OpenClaw 及任意 LLM agent）直接调用。6,089 个 skills、分布在 110 个仓库中，以 git 子模块（浅克隆）形式收录，分别放在 、、、 四个目录，一次克隆即可拿到整套工具箱。\n📊 实时排名见 STARS.md —— 由 GitHub Action 每周自动刷新。🧭 候选收录与筛选标准见 CURATION.md：里面记录了通过 registry/GitHub 调研发现的候选 skills、评审标准与安全检查清单。🗺️ 想了解整个自动化科研生态的全景，以及本仓库四个目录的划分逻辑，见 docs/landscape-2026.md（领域地图）。🧰 新手入门： 先看 catalog/STARTER-KITS.md，12 个科研阶段各 5 个有深度、过安全闸、互不重名的技能，可一键安装；近期领域变化见 2026 Q3 更新。🛠️ 维护者提交前建议运行 （或 中列出的等价命令）。 会先初始化顶层子模块，再尽力初始化上游仓库声明过的嵌套子模块，避免单个上游嵌套映射问题阻塞整个 checkout。⚠️ 不建议把所有 子模块一次性装进同一个 agent profile：不同集合里有不少同名但内容不同的技能，按名称解析时胜出者可能不确定。组合安装前请看 ，或启动本地静态服务后打开 。",
       "items": [
         {
           "node_type": "item",
           "title": "bytedance/deer-flow",
-          "description": "85.7k 系统",
+          "description": "86.0k 系统",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -97,11 +97,11 @@
             "id": 979115477,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T15:48:35Z",
-            "open_issues": 987,
+            "last_commit": "2026-12-01T06:55:37Z",
+            "open_issues": 982,
             "owner": "bytedance",
             "repo": "deer-flow",
-            "stars": 85957,
+            "stars": 86024,
             "topics": [
               "agent",
               "agentic",
@@ -128,7 +128,7 @@
         {
           "node_type": "item",
           "title": "mvanhorn/last30days-skill",
-          "description": "73.3k 技能",
+          "description": "78.0k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -137,11 +137,11 @@
             "id": 1140843380,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:42:50Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-01T06:40:45Z",
+            "open_issues": 64,
             "owner": "mvanhorn",
             "repo": "last30days-skill",
-            "stars": 77440,
+            "stars": 78456,
             "topics": [
               "agent-skills",
               "artificial-intelligence",
@@ -170,7 +170,7 @@
         {
           "node_type": "item",
           "title": "Imbad0202/academic-research-skills",
-          "description": "58.2k 技能",
+          "description": "59.1k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -179,11 +179,11 @@
             "id": 1167300963,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T15:05:01Z",
-            "open_issues": 54,
+            "last_commit": "2026-11-30T07:44:42Z",
+            "open_issues": 59,
             "owner": "Imbad0202",
             "repo": "academic-research-skills",
-            "stars": 59019,
+            "stars": 59184,
             "topics": [
               "academic-pipeline",
               "academic-writing",
@@ -200,7 +200,7 @@
         {
           "node_type": "item",
           "title": "K-Dense-AI/scientific-agent-skills",
-          "description": "58.2k 技能",
+          "description": "59.1k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -209,11 +209,11 @@
             "id": 1079456184,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T09:18:27Z",
+            "last_commit": "2026-11-30T09:18:39Z",
             "open_issues": 103,
             "owner": "K-Dense-AI",
             "repo": "scientific-agent-skills",
-            "stars": 58939,
+            "stars": 59108,
             "topics": [
               "agent-skills",
               "ai-scientist",
@@ -239,7 +239,7 @@
         {
           "node_type": "item",
           "title": "Yuan1z0825/nature-skills",
-          "description": "54.7k 技能",
+          "description": "55.6k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -248,11 +248,11 @@
             "id": 1219596233,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:24:27Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T02:33:49Z",
+            "open_issues": 4,
             "owner": "Yuan1z0825",
             "repo": "nature-skills",
-            "stars": 55501,
+            "stars": 55675,
             "topics": [
               "codex-skills",
               "nature",
@@ -264,7 +264,7 @@
         {
           "node_type": "item",
           "title": "stanford-oval/storm",
-          "description": "31.9k 系统",
+          "description": "32.0k 系统",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -274,10 +274,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-09-30T18:07:21Z",
-            "open_issues": 125,
+            "open_issues": 126,
             "owner": "stanford-oval",
             "repo": "storm",
-            "stars": 31976,
+            "stars": 31985,
             "topics": [
               "agentic-rag",
               "deep-research",
@@ -295,7 +295,7 @@
         {
           "node_type": "item",
           "title": "assafelovic/gpt-researcher",
-          "description": "30.9k 系统",
+          "description": "31.0k 系统",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -305,10 +305,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T18:34:39Z",
-            "open_issues": 38,
+            "open_issues": 42,
             "owner": "assafelovic",
             "repo": "gpt-researcher",
-            "stars": 30986,
+            "stars": 31011,
             "topics": [
               "agent",
               "ai",
@@ -327,35 +327,8 @@
         },
         {
           "node_type": "item",
-          "title": "dzhng/deep-research",
-          "description": "19.9k 系统",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.",
-            "homepage": null,
-            "id": 926861272,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-04-11T23:58:25Z",
-            "open_issues": 92,
-            "owner": "dzhng",
-            "repo": "deep-research",
-            "stars": 19949,
-            "topics": [
-              "agent",
-              "ai",
-              "gpt",
-              "o3-mini",
-              "research"
-            ]
-          },
-          "first_seen": "2026-08-29T00:58:21.287Z"
-        },
-        {
-          "node_type": "item",
           "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
-          "description": "19.7k 技能",
+          "description": "20.2k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -364,11 +337,11 @@
             "id": 1177608268,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:04:35Z",
-            "open_issues": 76,
+            "last_commit": "2026-12-01T07:32:06Z",
+            "open_issues": 77,
             "owner": "wanshuiyin",
             "repo": "Auto-claude-code-research-in-sleep",
-            "stars": 20104,
+            "stars": 20223,
             "topics": [
               "ai-research",
               "ai-tools",
@@ -396,6 +369,33 @@
         },
         {
           "node_type": "item",
+          "title": "dzhng/deep-research",
+          "description": "19.9k 系统",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.",
+            "homepage": null,
+            "id": 926861272,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-04-11T23:58:25Z",
+            "open_issues": 92,
+            "owner": "dzhng",
+            "repo": "deep-research",
+            "stars": 19952,
+            "topics": [
+              "agent",
+              "ai",
+              "gpt",
+              "o3-mini",
+              "research"
+            ]
+          },
+          "first_seen": "2026-08-29T00:58:21.287Z"
+        },
+        {
+          "node_type": "item",
           "title": "HKUDS/DeepCode",
           "description": "16.9k 系统",
           "children": [],
@@ -406,11 +406,11 @@
             "id": 983246568,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:05:22Z",
-            "open_issues": 37,
+            "last_commit": "2026-11-30T12:15:47Z",
+            "open_issues": 47,
             "owner": "HKUDS",
             "repo": "DeepCode",
-            "stars": 16881,
+            "stars": 16886,
             "topics": [
               "agentic-coding",
               "harness-engineering",
@@ -421,29 +421,8 @@
         },
         {
           "node_type": "item",
-          "title": "SakanaAI/AI-Scientist",
-          "description": "15.0k 系统",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬",
-            "homepage": null,
-            "id": 841376583,
-            "language": "Jupyter Notebook",
-            "license": "NOASSERTION",
-            "last_commit": "2025-12-19T07:46:21Z",
-            "open_issues": 125,
-            "owner": "SakanaAI",
-            "repo": "AI-Scientist",
-            "stars": 15060,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:58:21.287Z"
-        },
-        {
-          "node_type": "item",
           "title": "Imbad0202/academic-research-skills-codex",
-          "description": "15.0k 技能",
+          "description": "15.3k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -456,7 +435,7 @@
             "open_issues": 2,
             "owner": "Imbad0202",
             "repo": "academic-research-skills-codex",
-            "stars": 15245,
+            "stars": 15298,
             "topics": [
               "academic-pipeline",
               "academic-research",
@@ -474,8 +453,29 @@
         },
         {
           "node_type": "item",
+          "title": "SakanaAI/AI-Scientist",
+          "description": "15.1k 系统",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬",
+            "homepage": null,
+            "id": 841376583,
+            "language": "Jupyter Notebook",
+            "license": "NOASSERTION",
+            "last_commit": "2025-12-19T07:46:21Z",
+            "open_issues": 125,
+            "owner": "SakanaAI",
+            "repo": "AI-Scientist",
+            "stars": 15063,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:58:21.287Z"
+        },
+        {
+          "node_type": "item",
           "title": "aiming-lab/AutoResearchClaw",
-          "description": "14.9k 系统",
+          "description": "15.0k 系统",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -485,10 +485,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-19T03:35:13Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "aiming-lab",
             "repo": "AutoResearchClaw",
-            "stars": 15008,
+            "stars": 15024,
             "topics": [
               "autonomous-research",
               "citation-verification",
@@ -506,7 +506,7 @@
         {
           "node_type": "item",
           "title": "Orchestra-Research/AI-Research-SKILLs",
-          "description": "14.8k 技能",
+          "description": "14.9k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -519,7 +519,7 @@
             "open_issues": 28,
             "owner": "Orchestra-Research",
             "repo": "AI-Research-SKILLs",
-            "stars": 14910,
+            "stars": 14946,
             "topics": [
               "ai",
               "ai-research",
@@ -542,7 +542,7 @@
         {
           "node_type": "item",
           "title": "HKUSTDial/Supervisor-Skills",
-          "description": "13.4k 技能",
+          "description": "13.9k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -552,10 +552,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-23T12:53:43Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "HKUSTDial",
             "repo": "Supervisor-Skills",
-            "stars": 13878,
+            "stars": 13974,
             "topics": [
               "ai-research",
               "ai-researcher",
@@ -621,7 +621,7 @@
         {
           "node_type": "item",
           "title": "Future-House/paper-qa",
-          "description": "9.6k 系统",
+          "description": "9.7k 系统",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -630,11 +630,11 @@
             "id": 597583114,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-16T16:16:21Z",
-            "open_issues": 165,
+            "last_commit": "2026-11-30T12:39:33Z",
+            "open_issues": 166,
             "owner": "Future-House",
             "repo": "paper-qa",
-            "stars": 9707,
+            "stars": 9718,
             "topics": [
               "ai",
               "rag",
@@ -647,7 +647,7 @@
         {
           "node_type": "item",
           "title": "LearningCircuit/local-deep-research",
-          "description": "9.6k 系统",
+          "description": "9.7k 系统",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -656,11 +656,11 @@
             "id": 929868765,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:04:51Z",
-            "open_issues": 2167,
+            "last_commit": "2026-12-01T06:22:30Z",
+            "open_issues": 2488,
             "owner": "LearningCircuit",
             "repo": "local-deep-research",
-            "stars": 9693,
+            "stars": 9701,
             "topics": [
               "academia",
               "anthropic",
@@ -689,7 +689,7 @@
         {
           "node_type": "item",
           "title": "Master-cai/Research-Paper-Writing-Skills",
-          "description": "8.5k 技能",
+          "description": "8.7k 技能",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -702,7 +702,7 @@
             "open_issues": 0,
             "owner": "Master-cai",
             "repo": "Research-Paper-Writing-Skills",
-            "stars": 8667,
+            "stars": 8707,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -726,10 +726,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-03-26T00:07:37Z",
-            "open_issues": 192,
+            "open_issues": 193,
             "owner": "karpathy",
             "repo": "autoresearch",
-            "stars": 100789,
+            "stars": 100856,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -737,7 +737,7 @@
         {
           "node_type": "item",
           "title": "SakanaAI/AI-Scientist",
-          "description": "~15.0k Python 提想法、跑实验、写论文并自动评审。",
+          "description": "~15.1k Python 提想法、跑实验、写论文并自动评审。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -750,7 +750,7 @@
             "open_issues": 125,
             "owner": "SakanaAI",
             "repo": "AI-Scientist",
-            "stars": 15060,
+            "stars": 15063,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -758,7 +758,7 @@
         {
           "node_type": "item",
           "title": "aiming-lab/AutoResearchClaw",
-          "description": "~14.9k Agent 全自主、自进化研究，从想法到论文。",
+          "description": "~15.0k Agent 全自主、自进化研究，从想法到论文。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -768,10 +768,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-19T03:35:13Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "aiming-lab",
             "repo": "AutoResearchClaw",
-            "stars": 15008,
+            "stars": 15024,
             "topics": [
               "autonomous-research",
               "citation-verification",
@@ -789,7 +789,7 @@
         {
           "node_type": "item",
           "title": "SakanaAI/AI-Scientist-v2",
-          "description": "~7.5k Python v2 —— 智能体树搜索，产出 workshop 级论文，更少模板约束。",
+          "description": "~7.6k Python v2 —— 智能体树搜索，产出 workshop 级论文，更少模板约束。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -802,7 +802,7 @@
             "open_issues": 80,
             "owner": "SakanaAI",
             "repo": "AI-Scientist-v2",
-            "stars": 7569,
+            "stars": 7573,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -810,7 +810,7 @@
         {
           "node_type": "item",
           "title": "alphaXiv/OpenResearch",
-          "description": "🧩 ~8.5k Rust · TS 把 Claude Code / Codex / OpenCode / Cursor 变成研究智能体；本地优先，每次运行一个 git worktree。自带可关闭的遥测。",
+          "description": "🧩 ~8.6k Rust · TS 把 Claude Code / Codex / OpenCode / Cursor 变成研究智能体；本地优先，每次运行一个 git worktree。自带可关闭的遥测。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -819,11 +819,11 @@
             "id": 1261663145,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-26T02:02:42Z",
-            "open_issues": 46,
+            "last_commit": "2026-12-01T04:49:12Z",
+            "open_issues": 54,
             "owner": "alphaXiv",
             "repo": "OpenResearch",
-            "stars": 8586,
+            "stars": 8599,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -831,7 +831,7 @@
         {
           "node_type": "item",
           "title": "SamuelSchmidgall/AgentLaboratory",
-          "description": "~5.9k Python LLM 智能体充当研究助理，覆盖完整流水线。",
+          "description": "~6.0k Python LLM 智能体充当研究助理，覆盖完整流水线。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -844,7 +844,7 @@
             "open_issues": 75,
             "owner": "SamuelSchmidgall",
             "repo": "AgentLaboratory",
-            "stars": 5956,
+            "stars": 5959,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -865,7 +865,7 @@
             "open_issues": 53,
             "owner": "HKUDS",
             "repo": "AI-Researcher",
-            "stars": 5915,
+            "stars": 5920,
             "topics": [
               "ai-researcher"
             ]
@@ -888,7 +888,7 @@
             "open_issues": 9,
             "owner": "sapientinc",
             "repo": "PRAXIST",
-            "stars": 5463,
+            "stars": 5462,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -905,11 +905,11 @@
             "id": 1287804060,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T22:57:41Z",
-            "open_issues": 44,
+            "last_commit": "2026-12-01T06:14:00Z",
+            "open_issues": 39,
             "owner": "aipoch",
             "repo": "open-science",
-            "stars": 5595,
+            "stars": 5603,
             "topics": [
               "agent-skills",
               "ai-agent",
@@ -948,10 +948,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T18:28:10Z",
-            "open_issues": 56,
+            "open_issues": 55,
             "owner": "EvoScientist",
             "repo": "EvoScientist",
-            "stars": 5138,
+            "stars": 5141,
             "topics": [
               "ai-agent",
               "ai4science",
@@ -977,7 +977,7 @@
             "open_issues": 20,
             "owner": "ResearAI",
             "repo": "DeepScientist",
-            "stars": 3421,
+            "stars": 3422,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -998,7 +998,7 @@
             "open_issues": 6,
             "owner": "EvoMap",
             "repo": "AutoResearch",
-            "stars": 3116,
+            "stars": 3117,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -1019,7 +1019,7 @@
             "open_issues": 147,
             "owner": "OpenNSWM-Lab",
             "repo": "FAROS",
-            "stars": 3054,
+            "stars": 3055,
             "topics": [
               "academic-research",
               "academic-writing",
@@ -1061,7 +1061,7 @@
             "open_issues": 7,
             "owner": "InternScience",
             "repo": "InternAgent",
-            "stars": 1472,
+            "stars": 1473,
             "topics": [
               "agentic-framework",
               "ai-scientists",
@@ -1091,7 +1091,7 @@
             "open_issues": 18,
             "owner": "K-Dense-AI",
             "repo": "k-dense-byok",
-            "stars": 1484,
+            "stars": 1485,
             "topics": [
               "agentic-ai",
               "ai-agent",
@@ -1149,7 +1149,7 @@
         {
           "node_type": "item",
           "title": "SakanaAI/AI-Scientist-v3",
-          "description": "🧩 ~751 Python · Docker v3「智能体科学家」：以技能驱动、Docker 隔离的六阶段流水线编排编码智能体（arXiv 2610.18933）。",
+          "description": "🧩 ~802 Python · Docker v3「智能体科学家」：以技能驱动、Docker 隔离的六阶段流水线编排编码智能体（arXiv 2610.18933）。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1159,10 +1159,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-20T16:33:28Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "SakanaAI",
             "repo": "AI-Scientist-v3",
-            "stars": 800,
+            "stars": 806,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -1191,7 +1191,7 @@
         {
           "node_type": "item",
           "title": "Sibyl-Research-Team/AutoResearch-SibylSystem",
-          "description": "~290 Claude Code 自进化自主研究系统，原生构建于 Claude Code。",
+          "description": "~291 Claude Code 自进化自主研究系统，原生构建于 Claude Code。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1271,7 +1271,7 @@
             "open_issues": 2,
             "owner": "tsinghua-fib-lab",
             "repo": "OmniScientist",
-            "stars": 209,
+            "stars": 210,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -1285,7 +1285,7 @@
         {
           "node_type": "item",
           "title": "bytedance/deer-flow",
-          "description": "~85.7k LangGraph 深度研究，支持人机协同。",
+          "description": "~86.0k LangGraph 深度研究，支持人机协同。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1294,11 +1294,11 @@
             "id": 979115477,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T15:48:35Z",
-            "open_issues": 987,
+            "last_commit": "2026-12-01T06:55:37Z",
+            "open_issues": 982,
             "owner": "bytedance",
             "repo": "deer-flow",
-            "stars": 85957,
+            "stars": 86024,
             "topics": [
               "agent",
               "agentic",
@@ -1325,7 +1325,7 @@
         {
           "node_type": "item",
           "title": "stanford-oval/storm",
-          "description": "~31.9k Python 维基百科式长篇报告合成（斯坦福）。",
+          "description": "~32.0k Python 维基百科式长篇报告合成（斯坦福）。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1335,10 +1335,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-09-30T18:07:21Z",
-            "open_issues": 125,
+            "open_issues": 126,
             "owner": "stanford-oval",
             "repo": "storm",
-            "stars": 31976,
+            "stars": 31985,
             "topics": [
               "agentic-rag",
               "deep-research",
@@ -1356,7 +1356,7 @@
         {
           "node_type": "item",
           "title": "assafelovic/gpt-researcher",
-          "description": "~30.9k Python 规划 → 抓取 → 带引用报告。经典之作。",
+          "description": "~31.0k Python 规划 → 抓取 → 带引用报告。经典之作。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1366,10 +1366,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T18:34:39Z",
-            "open_issues": 38,
+            "open_issues": 42,
             "owner": "assafelovic",
             "repo": "gpt-researcher",
-            "stars": 30986,
+            "stars": 31011,
             "topics": [
               "agent",
               "ai",
@@ -1402,7 +1402,7 @@
             "open_issues": 92,
             "owner": "dzhng",
             "repo": "deep-research",
-            "stars": 19949,
+            "stars": 19952,
             "topics": [
               "agent",
               "ai",
@@ -1437,7 +1437,7 @@
         {
           "node_type": "item",
           "title": "Future-House/paper-qa",
-          "description": "~9.6k Python PaperQA2 —— 对科学 PDF 做高准确率、带引用的 RAG 问答。",
+          "description": "~9.7k Python PaperQA2 —— 对科学 PDF 做高准确率、带引用的 RAG 问答。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1446,11 +1446,11 @@
             "id": 597583114,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-16T16:16:21Z",
-            "open_issues": 165,
+            "last_commit": "2026-11-30T12:39:33Z",
+            "open_issues": 166,
             "owner": "Future-House",
             "repo": "paper-qa",
-            "stars": 9707,
+            "stars": 9718,
             "topics": [
               "ai",
               "rag",
@@ -1463,7 +1463,7 @@
         {
           "node_type": "item",
           "title": "LearningCircuit/local-deep-research",
-          "description": "~9.6k Python 本地、隐私优先的深度研究；接入 arXiv + PubMed，SimpleQA 约 95%。",
+          "description": "~9.7k Python 本地、隐私优先的深度研究；接入 arXiv + PubMed，SimpleQA 约 95%。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1472,11 +1472,11 @@
             "id": 929868765,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:04:51Z",
-            "open_issues": 2167,
+            "last_commit": "2026-12-01T06:22:30Z",
+            "open_issues": 2488,
             "owner": "LearningCircuit",
             "repo": "local-deep-research",
-            "stars": 9693,
+            "stars": 9701,
             "topics": [
               "academia",
               "anthropic",
@@ -1518,7 +1518,7 @@
             "open_issues": 48,
             "owner": "nickscamara",
             "repo": "open-deep-research",
-            "stars": 6300,
+            "stars": 6301,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -1539,7 +1539,7 @@
             "open_issues": 33,
             "owner": "HKUDS",
             "repo": "Auto-Deep-Research",
-            "stars": 1757,
+            "stars": 1756,
             "topics": [
               "agent",
               "deep-research",
@@ -1581,11 +1581,11 @@
             "id": 953182014,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T04:36:44Z",
+            "last_commit": "2026-12-01T07:17:29Z",
             "open_issues": 2,
             "owner": "khoj-ai",
             "repo": "openpaper",
-            "stars": 527,
+            "stars": 528,
             "topics": [
               "ai",
               "ai-assistant",
@@ -1639,11 +1639,11 @@
             "id": 983246568,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:05:22Z",
-            "open_issues": 37,
+            "last_commit": "2026-11-30T12:15:47Z",
+            "open_issues": 47,
             "owner": "HKUDS",
             "repo": "DeepCode",
-            "stars": 16881,
+            "stars": 16886,
             "topics": [
               "agentic-coding",
               "harness-engineering",
@@ -1655,7 +1655,7 @@
         {
           "node_type": "item",
           "title": "going-doer/Paper2Code",
-          "description": "~5.0k Python PaperCoder —— 将 ML 论文自动转为可运行的代码仓库。",
+          "description": "~5.1k Python PaperCoder —— 将 ML 论文自动转为可运行的代码仓库。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1668,7 +1668,7 @@
             "open_issues": 17,
             "owner": "going-doer",
             "repo": "Paper2Code",
-            "stars": 5053,
+            "stars": 5052,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -1676,7 +1676,7 @@
         {
           "node_type": "item",
           "title": "ruc-datalab/DeepAnalyze",
-          "description": "🧩 ~4.8k Python 号称首个自主数据科学 agentic LLM：自动分析海量数据并一键生成专业分析报告。",
+          "description": "🧩 ~4.9k Python 号称首个自主数据科学 agentic LLM：自动分析海量数据并一键生成专业分析报告。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1689,7 +1689,7 @@
             "open_issues": 27,
             "owner": "ruc-datalab",
             "repo": "DeepAnalyze",
-            "stars": 4854,
+            "stars": 4857,
             "topics": [
               "agent",
               "agentic",
@@ -1731,7 +1731,7 @@
             "open_issues": 11,
             "owner": "TheBlewish",
             "repo": "Automated-AI-Web-Researcher-Ollama",
-            "stars": 3021,
+            "stars": 3020,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -1748,11 +1748,11 @@
             "id": 832482665,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T20:37:00Z",
+            "last_commit": "2026-11-30T20:36:26Z",
             "open_issues": 11,
             "owner": "zi-yue-1129",
             "repo": "DATAGEN",
-            "stars": 1818,
+            "stars": 1820,
             "topics": [
               "agent",
               "ai",
@@ -1789,7 +1789,7 @@
             "open_issues": 3,
             "owner": "WecoAI",
             "repo": "aideml",
-            "stars": 1638,
+            "stars": 1639,
             "topics": [
               "ai",
               "ai-agents",
@@ -1821,7 +1821,7 @@
             "open_issues": 16,
             "owner": "Xiangyue-Zhang",
             "repo": "auto-deep-researcher-24x7",
-            "stars": 1144,
+            "stars": 1145,
             "topics": [
               "ai-agent",
               "autonomous-agent",
@@ -1855,7 +1855,7 @@
             "open_issues": 1,
             "owner": "RUC-NLPIR",
             "repo": "Arbor",
-            "stars": 1158,
+            "stars": 1160,
             "topics": [
               "agents",
               "autonomous-agents",
@@ -1867,7 +1867,7 @@
         {
           "node_type": "item",
           "title": "Just-Curieous/Curie",
-          "description": "~375 Python 严谨、可复现的 ML 研究实验智能体。",
+          "description": "~373 Python 严谨、可复现的 ML 研究实验智能体。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1876,11 +1876,11 @@
             "id": 926207459,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T04:06:57Z",
+            "last_commit": "2026-12-01T03:15:21Z",
             "open_issues": 23,
             "owner": "Just-Curieous",
             "repo": "Curie",
-            "stars": 374,
+            "stars": 373,
             "topics": [
               "ai-agents",
               "ai-for-science",
@@ -1938,11 +1938,11 @@
             "id": 951543275,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T19:16:43Z",
+            "last_commit": "2026-11-30T18:59:36Z",
             "open_issues": 146,
             "owner": "snap-stanford",
             "repo": "Biomni",
-            "stars": 4117,
+            "stars": 4119,
             "topics": [
               "agent",
               "ai",
@@ -1975,7 +1975,7 @@
         {
           "node_type": "item",
           "title": "zou-group/virtual-lab",
-          "description": "~775 多智能体 一支 LLM「科学家」团队开展跨学科研究（斯坦福）。",
+          "description": "~778 多智能体 一支 LLM「科学家」团队开展跨学科研究（斯坦福）。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1996,7 +1996,7 @@
         {
           "node_type": "item",
           "title": "Future-House/robin",
-          "description": "~764 生物医学 多智能体科学发现；提出并验证了干性 AMD 候选药。",
+          "description": "~767 生物医学 多智能体科学发现；提出并验证了干性 AMD 候选药。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2017,7 +2017,7 @@
         {
           "node_type": "item",
           "title": "lamm-mit/SciAgentsDiscovery",
-          "description": "~643 材料 MIT —— 多智能体自动科学发现与假设生成。",
+          "description": "~644 材料 MIT —— 多智能体自动科学发现与假设生成。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2086,7 +2086,7 @@
         {
           "node_type": "item",
           "title": "Imbad0202/academic-research-skills",
-          "description": "🧩 ⭐ ~58.2k Claude Code · Python 重点。 学术研究 → 写作 → 评审 → 修订 → 定稿流水线。",
+          "description": "🧩 ⭐ ~59.1k Claude Code · Python 重点。 学术研究 → 写作 → 评审 → 修订 → 定稿流水线。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2095,11 +2095,11 @@
             "id": 1167300963,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T15:05:01Z",
-            "open_issues": 54,
+            "last_commit": "2026-11-30T07:44:42Z",
+            "open_issues": 59,
             "owner": "Imbad0202",
             "repo": "academic-research-skills",
-            "stars": 59019,
+            "stars": 59184,
             "topics": [
               "academic-pipeline",
               "academic-writing",
@@ -2116,7 +2116,7 @@
         {
           "node_type": "item",
           "title": "Yuan1z0825/nature-skills",
-          "description": "🧩 ~54.7k Claude Code · Python Nature 级学术表达 + 科研绘图，Claude 与 Codex 双支持。",
+          "description": "🧩 ~55.6k Claude Code · Python Nature 级学术表达 + 科研绘图，Claude 与 Codex 双支持。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2125,11 +2125,11 @@
             "id": 1219596233,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:24:27Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T02:33:49Z",
+            "open_issues": 4,
             "owner": "Yuan1z0825",
             "repo": "nature-skills",
-            "stars": 55501,
+            "stars": 55675,
             "topics": [
               "codex-skills",
               "nature",
@@ -2141,7 +2141,7 @@
         {
           "node_type": "item",
           "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
-          "description": "🧩 ~19.7k Markdown skills ARIS —— 跨模型互审循环、想法发现、实验自动化，无框架锁定。",
+          "description": "🧩 ~20.2k Markdown skills ARIS —— 跨模型互审循环、想法发现、实验自动化，无框架锁定。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2150,11 +2150,11 @@
             "id": 1177608268,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:04:35Z",
-            "open_issues": 76,
+            "last_commit": "2026-12-01T07:32:06Z",
+            "open_issues": 77,
             "owner": "wanshuiyin",
             "repo": "Auto-claude-code-research-in-sleep",
-            "stars": 20104,
+            "stars": 20223,
             "topics": [
               "ai-research",
               "ai-tools",
@@ -2224,7 +2224,7 @@
             "open_issues": 0,
             "owner": "uditgoenka",
             "repo": "autoresearch",
-            "stars": 6884,
+            "stars": 6889,
             "topics": [
               "ai",
               "autonomous-agent",
@@ -2255,7 +2255,7 @@
             "open_issues": 0,
             "owner": "Galaxy-Dawn",
             "repo": "claude-scholar",
-            "stars": 6127,
+            "stars": 6132,
             "topics": [
               "academic-research",
               "ai-agents",
@@ -2276,7 +2276,7 @@
         {
           "node_type": "item",
           "title": "54yyyu/zotero-mcp",
-          "description": "🧩 ~6.0k MCP · Python 把 Zotero 文献库接入任意 MCP 智能体：讨论论文、生成摘要、分析引用。",
+          "description": "🧩 ~6.1k MCP · Python 把 Zotero 文献库接入任意 MCP 智能体：讨论论文、生成摘要、分析引用。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2286,10 +2286,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-24T17:28:03Z",
-            "open_issues": 72,
+            "open_issues": 75,
             "owner": "54yyyu",
             "repo": "zotero-mcp",
-            "stars": 6119,
+            "stars": 6143,
             "topics": [
               "ai-agent",
               "chatgpt",
@@ -2309,7 +2309,7 @@
         {
           "node_type": "item",
           "title": "brycewang-stanford/Auto-Empirical-Research-Skills",
-          "description": "🧩 ~5.1k Claude Code · Codex 🏆 社会科学第一。 1,100+ 个实证研究技能，外加 23,000+ 个技能的生态地图，覆盖 8 大社科学科。",
+          "description": "🧩 ~5.3k Claude Code · Codex 🏆 社会科学第一。 1,100+ 个实证研究技能，外加 23,000+ 个技能的生态地图，覆盖 8 大社科学科。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2318,11 +2318,11 @@
             "id": 1200204014,
             "language": "Stata",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T12:14:14Z",
+            "last_commit": "2026-11-30T16:20:16Z",
             "open_issues": 2,
             "owner": "brycewang-stanford",
             "repo": "Auto-Empirical-Research-Skills",
-            "stars": 5198,
+            "stars": 5367,
             "topics": [
               "academic-research",
               "agent-skills",
@@ -2361,7 +2361,7 @@
             "open_issues": 6,
             "owner": "Norman-bury",
             "repo": "research-writing-skill",
-            "stars": 3708,
+            "stars": 3721,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2382,7 +2382,7 @@
             "open_issues": 6,
             "owner": "Adkid-Zephyr",
             "repo": "anti-defensive-writing-Skill",
-            "stars": 7499,
+            "stars": 7592,
             "topics": [
               "academic-writing",
               "ai-writing",
@@ -2396,7 +2396,7 @@
         {
           "node_type": "item",
           "title": "google-deepmind/science-skills",
-          "description": "🧩 ~3.5k Agent Skills · Python Google DeepMind 官方科学技能包——40 个接地气、省 token 的技能，接入 AlphaGenome、AFDB、UniProt 等 30+ 数据库与工具。",
+          "description": "🧩 ~3.6k Agent Skills · Python Google DeepMind 官方科学技能包——40 个接地气、省 token 的技能，接入 AlphaGenome、AFDB、UniProt 等 30+ 数据库与工具。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2409,7 +2409,7 @@
             "open_issues": 3,
             "owner": "google-deepmind",
             "repo": "science-skills",
-            "stars": 3557,
+            "stars": 3561,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2430,7 +2430,7 @@
             "open_issues": 9,
             "owner": "blazickjp",
             "repo": "arxiv-mcp-server",
-            "stars": 3313,
+            "stars": 3315,
             "topics": [
               "ai",
               "arxiv",
@@ -2449,7 +2449,7 @@
         {
           "node_type": "item",
           "title": "mikubaka88/CCFA-Skills",
-          "description": "🧩 ~4.0k Claude Code · LaTeX 面向 CCF-A 顶会论文的技能族：研究主线、选题评审、实验设计、诚信审计与 LaTeX 模板。",
+          "description": "🧩 ~4.5k Claude Code · LaTeX 面向 CCF-A 顶会论文的技能族：研究主线、选题评审、实验设计、诚信审计与 LaTeX 模板。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2462,7 +2462,7 @@
             "open_issues": 8,
             "owner": "mikubaka88",
             "repo": "CCFA-Skills",
-            "stars": 4411,
+            "stars": 4498,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2483,7 +2483,7 @@
             "open_issues": 25,
             "owner": "openags",
             "repo": "paper-search-mcp",
-            "stars": 3224,
+            "stars": 3235,
             "topics": [
               "ai-scientist",
               "arxiv-papers",
@@ -2509,7 +2509,7 @@
             "open_issues": 11,
             "owner": "K-Dense-AI",
             "repo": "claude-scientific-writer",
-            "stars": 2616,
+            "stars": 2618,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -2537,7 +2537,7 @@
             "open_issues": 9,
             "owner": "AIScientists-Dev",
             "repo": "academic-humanizer",
-            "stars": 6701,
+            "stars": 6831,
             "topics": [
               "academic-writing",
               "grant-writing",
@@ -2567,7 +2567,7 @@
             "open_issues": 1,
             "owner": "pedrohcgs",
             "repo": "claude-code-my-workflow",
-            "stars": 1745,
+            "stars": 1752,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -2598,7 +2598,7 @@
             "id": 942272855,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T16:27:59Z",
+            "last_commit": "2026-11-30T07:20:19Z",
             "open_issues": 10,
             "owner": "mims-harvard",
             "repo": "ToolUniverse",
@@ -2640,7 +2640,7 @@
             "open_issues": 1,
             "owner": "lishix520",
             "repo": "academic-paper-skills",
-            "stars": 1514,
+            "stars": 1516,
             "topics": [
               "academic-writing",
               "claude-code",
@@ -2667,7 +2667,7 @@
             "open_issues": 8,
             "owner": "huangkiki",
             "repo": "dailypaper-skills",
-            "stars": 1380,
+            "stars": 1385,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2688,7 +2688,7 @@
             "open_issues": 1,
             "owner": "LeonChaoX",
             "repo": "qinyan-academic-skills",
-            "stars": 1079,
+            "stars": 1082,
             "topics": [
               "academic",
               "ai-assistant",
@@ -2707,7 +2707,7 @@
         {
           "node_type": "item",
           "title": "mshumer/autonomous-researcher",
-          "description": "🧩 ~826 Agent 轻量级自主研究智能体。",
+          "description": "🧩 ~824 Agent 轻量级自主研究智能体。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2720,7 +2720,7 @@
             "open_issues": 4,
             "owner": "mshumer",
             "repo": "autonomous-researcher",
-            "stars": 826,
+            "stars": 824,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -2728,7 +2728,7 @@
         {
           "node_type": "item",
           "title": "andrehuang/research-companion",
-          "description": "🧩 ~727 Claude Code 战略型科研思考智能体：选题评估、项目分诊、头脑风暴。",
+          "description": "🧩 ~729 Claude Code 战略型科研思考智能体：选题评估、项目分诊、头脑风暴。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2749,7 +2749,7 @@
         {
           "node_type": "item",
           "title": "Light0305/Light-skills",
-          "description": "🧩 ~1.1k Claude Code · Codex 全流程科研技能包：28 个技能覆盖调研 → 写作 → 审稿 → 投稿，配套 9 个可核查知识库与对抗式自检。",
+          "description": "🧩 ~1.2k Claude Code · Codex 全流程科研技能包：28 个技能覆盖调研 → 写作 → 审稿 → 投稿，配套 9 个可核查知识库与对抗式自检。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2762,7 +2762,7 @@
             "open_issues": 0,
             "owner": "Light0305",
             "repo": "Light-Science",
-            "stars": 1171,
+            "stars": 1196,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -2798,7 +2798,7 @@
             "open_issues": 24,
             "owner": "anthropics",
             "repo": "life-sciences",
-            "stars": 660,
+            "stars": 664,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2806,7 +2806,7 @@
         {
           "node_type": "item",
           "title": "Boom5426/Nature-Paper-Skills",
-          "description": "🧩 ~692 Claude Code · TeX Nature 风格论文的起草、修订、审稿与返修技能。",
+          "description": "🧩 ~709 Claude Code · TeX Nature 风格论文的起草、修订、审稿与返修技能。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2819,7 +2819,7 @@
             "open_issues": 0,
             "owner": "Boom5426",
             "repo": "Nature-Paper-Skills",
-            "stars": 707,
+            "stars": 709,
             "topics": [
               "nature-paper",
               "paper",
@@ -2834,7 +2834,7 @@
         {
           "node_type": "item",
           "title": "lllllllama/RigorPilot-Skills",
-          "description": "🧩 ~490 Agent Skills · Python 以 README 为起点的论文复现技能：受限执行、可审计证据链。",
+          "description": "🧩 ~489 Agent Skills · Python 以 README 为起点的论文复现技能：受限执行、可审计证据链。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2861,7 +2861,7 @@
         {
           "node_type": "item",
           "title": "NVIDIA-BioNeMo/bionemo-agent-toolkit",
-          "description": "🧩 ~512 Agent Skills · NIM NVIDIA BioNeMo NIM 技能（Boltz-2、DiffDock、Evo2、GenMol、OpenFold3 等），面向 GPU 结构生物学与基因组学；技能文本为 CC-BY-4.0。",
+          "description": "🧩 ~514 Agent Skills · NIM NVIDIA BioNeMo NIM 技能（Boltz-2、DiffDock、Evo2、GenMol、OpenFold3 等），面向 GPU 结构生物学与基因组学；技能文本为 CC-BY-4.0。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2870,11 +2870,11 @@
             "id": 1277544698,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-21T21:56:46Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T01:31:33Z",
+            "open_issues": 6,
             "owner": "NVIDIA-BioNeMo",
             "repo": "bionemo-agent-toolkit",
-            "stars": 514,
+            "stars": 515,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2892,10 +2892,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-13T17:25:43Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "EvoScientist",
             "repo": "EvoSkills",
-            "stars": 488,
+            "stars": 489,
             "topics": [
               "ai-agent",
               "ai4science",
@@ -2921,7 +2921,7 @@
             "open_issues": 2,
             "owner": "TobiasLee",
             "repo": "Rebuttal-Skill",
-            "stars": 518,
+            "stars": 519,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -2929,7 +2929,7 @@
         {
           "node_type": "item",
           "title": "jamditis/claude-skills-journalism",
-          "description": "🧩 ~459 Claude Code 新闻/媒体/学术交叉的技能集：事实核查、FOIA 申请、数据新闻、学术写作等 54 个 skill。",
+          "description": "🧩 ~468 Claude Code 新闻/媒体/学术交叉的技能集：事实核查、FOIA 申请、数据新闻、学术写作等 54 个 skill。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2939,10 +2939,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-25T21:24:35Z",
-            "open_issues": 25,
+            "open_issues": 26,
             "owner": "jamditis",
             "repo": "claude-skills-journalism",
-            "stars": 468,
+            "stars": 469,
             "topics": [
               "academic-writing",
               "claude",
@@ -2977,7 +2977,7 @@
             "open_issues": 5,
             "owner": "lingzhi227",
             "repo": "agent-research-skills",
-            "stars": 483,
+            "stars": 485,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -2985,7 +2985,7 @@
         {
           "node_type": "item",
           "title": "K-Dense-AI/science-superpowers",
-          "description": "🧩 ~376 Agent Skills 面向智能体的科研过程纪律——以预注册代替 TDD、可行性优先、异常排查。",
+          "description": "🧩 ~379 Agent Skills 面向智能体的科研过程纪律——以预注册代替 TDD、可行性优先、异常排查。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3025,7 +3025,7 @@
             "open_issues": 0,
             "owner": "LMDHQ-0420",
             "repo": "ResearchPilot-Skills",
-            "stars": 339,
+            "stars": 340,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -3054,7 +3054,7 @@
         {
           "node_type": "item",
           "title": "ai4s-research/ai4s-skills",
-          "description": "🧩 ~275 Claude Code · Python 7 个「AI for Science」skill：主题探索 → 文献综述 → 可运行实验 → 写作 → 诚信审计。",
+          "description": "🧩 ~278 Claude Code · Python 7 个「AI for Science」skill：主题探索 → 文献综述 → 可运行实验 → 写作 → 诚信审计。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3067,7 +3067,7 @@
             "open_issues": 0,
             "owner": "ai4s-research",
             "repo": "ai4s-skills",
-            "stars": 277,
+            "stars": 278,
             "topics": [
               "agent-skills",
               "ai-agent",
@@ -3140,7 +3140,7 @@
         {
           "node_type": "item",
           "title": "flonat/claude-research",
-          "description": "🧩 ~154 Claude Code · Python 面向 PhD 的完整科研基建：50 个 skills + agents + hooks + rules，含 /bib-validate、/pre-submission-report 等命令。",
+          "description": "🧩 ~155 Claude Code · Python 面向 PhD 的完整科研基建：50 个 skills + agents + hooks + rules，含 /bib-validate、/pre-submission-report 等命令。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3191,7 +3191,7 @@
         {
           "node_type": "item",
           "title": "poemswe/co-researcher",
-          "description": "🧩 ~139 Claude Code · Codex · Gemini CLI 跨 Claude Code、Codex、Gemini CLI 的多平台学术研究套件，含专门 agent 与 CLI 工作流。",
+          "description": "🧩 ~143 Claude Code · Codex · Gemini CLI 跨 Claude Code、Codex、Gemini CLI 的多平台学术研究套件，含专门 agent 与 CLI 工作流。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3220,7 +3220,7 @@
         {
           "node_type": "item",
           "title": "brycewang-stanford/stata-code",
-          "description": "🧩 ~57 Python · MCP · VS Code 面向实证研究的智能体 Stata 桥接器：在 Claude Code、Jupyter、VS Code 中跑 DiD / IV / RDD 与出版级表格，支持 StatsPAI 交叉验证。",
+          "description": "🧩 ~56 Python · MCP · VS Code 面向实证研究的智能体 Stata 桥接器：在 Claude Code、Jupyter、VS Code 中跑 DiD / IV / RDD 与出版级表格，支持 StatsPAI 交叉验证。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3233,7 +3233,7 @@
             "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "stata-code",
-            "stars": 56,
+            "stars": 57,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -3287,7 +3287,7 @@
         {
           "node_type": "item",
           "title": "brycewang-stanford/md2",
-          "description": "🧩 ~10 Web · CLI · MCP 一篇 Markdown，发遍公众号、知乎、小红书和 X：主题、小红书卡片、X 长推与封面。",
+          "description": "🧩 ~12 Web · CLI · MCP 一篇 Markdown，发遍公众号、知乎、小红书和 X：主题、小红书卡片、X 长推与封面。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3333,10 +3333,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-04-24T17:33:44Z",
-            "open_issues": 19,
+            "open_issues": 20,
             "owner": "openai",
             "repo": "mle-bench",
-            "stars": 1807,
+            "stars": 1808,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -3365,7 +3365,7 @@
         {
           "node_type": "item",
           "title": "Ayanami0730/deep_research_bench",
-          "description": "🧩 ~854 Deep research DeepResearch Bench——深度研究智能体事实上的标准榜单（报告质量 + 引用准确性）。",
+          "description": "🧩 ~861 Deep research DeepResearch Bench——深度研究智能体事实上的标准榜单（报告质量 + 引用准确性）。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3378,7 +3378,7 @@
             "open_issues": 25,
             "owner": "Ayanami0730",
             "repo": "deep_research_bench",
-            "stars": 860,
+            "stars": 862,
             "topics": [
               "agent",
               "benchmark",
@@ -3391,7 +3391,7 @@
         {
           "node_type": "item",
           "title": "snap-stanford/MLAgentBench",
-          "description": "~360 ML 工程 智能体完成端到端 ML 实验任务。",
+          "description": "~361 ML 工程 智能体完成端到端 ML 实验任务。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3433,7 +3433,7 @@
         {
           "node_type": "item",
           "title": "Future-House/aviary",
-          "description": "~289 科学智能体任务 面向挑战性科学任务的 language-agent gym（FutureHouse）。",
+          "description": "~291 科学智能体任务 面向挑战性科学任务的 language-agent gym（FutureHouse）。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3442,7 +3442,7 @@
             "id": 848437422,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:17:32Z",
+            "last_commit": "2026-11-30T19:50:44Z",
             "open_issues": 27,
             "owner": "Future-House",
             "repo": "aviary",
@@ -3469,10 +3469,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-10-28T09:34:07Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "InternScience",
             "repo": "ResearchClawBench",
-            "stars": 283,
+            "stars": 284,
             "topics": [
               "agent",
               "ai",
@@ -3526,7 +3526,7 @@
         {
           "node_type": "item",
           "title": "OSU-NLP-Group/ScienceAgentBench",
-          "description": "~186 数据驱动科学 在真实科研任务上严格评测智能体。",
+          "description": "~188 数据驱动科学 在真实科研任务上严格评测智能体。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3612,7 +3612,7 @@
             "open_issues": 9,
             "owner": "Future-House",
             "repo": "BixBench",
-            "stars": 155,
+            "stars": 156,
             "topics": [
               "artificial-intelligence",
               "bioinformatics",
@@ -3624,7 +3624,7 @@
         {
           "node_type": "item",
           "title": "allenai/asta-bench",
-          "description": "🧩 ~144 Scientific discovery AI2 的 AstaBench（ICLR 2026）：覆盖科学发现全流程的 2,400+ 道题。",
+          "description": "🧩 ~145 Scientific discovery AI2 的 AstaBench（ICLR 2026）：覆盖科学发现全流程的 2,400+ 道题。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3634,7 +3634,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-10T18:34:39Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "allenai",
             "repo": "asta-bench",
             "stars": 145,
@@ -3682,10 +3682,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-29T12:06:43Z",
-            "open_issues": 4,
+            "open_issues": 17,
             "owner": "VoltAgent",
             "repo": "awesome-agent-skills",
-            "stars": 37643,
+            "stars": 37678,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -3756,7 +3756,7 @@
             "open_issues": 1,
             "owner": "VILA-Lab",
             "repo": "Dive-into-Claude-Code",
-            "stars": 2265,
+            "stars": 2266,
             "topics": [
               "claude",
               "claude-code"
@@ -3776,11 +3776,11 @@
             "id": 1069616483,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-29T08:34:23Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-30T08:32:41Z",
+            "open_issues": 2,
             "owner": "ai4s-research",
             "repo": "awesome-ai-for-science",
-            "stars": 2127,
+            "stars": 2125,
             "topics": [
               "ai-for-science",
               "ai4s",
@@ -3847,11 +3847,11 @@
             "id": 1182951087,
             "language": "Python",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-23T21:29:45Z",
+            "last_commit": "2026-11-30T22:40:52Z",
             "open_issues": 11,
             "owner": "handsome-rich",
             "repo": "Awesome-Auto-Research-Tools",
-            "stars": 1311,
+            "stars": 1315,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:21.287Z"
@@ -3869,7 +3869,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-07-23T04:27:32Z",
-            "open_issues": 27,
+            "open_issues": 26,
             "owner": "DavidZWZ",
             "repo": "Awesome-Deep-Research",
             "stars": 878,
@@ -3891,7 +3891,7 @@
         {
           "node_type": "item",
           "title": "worldbench/awesome-ai-auto-research",
-          "description": "~584 一份 AI auto-research 综述。",
+          "description": "~586 一份 AI auto-research 综述。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3901,10 +3901,10 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2026-11-20T02:04:03Z",
-            "open_issues": 6,
+            "open_issues": 8,
             "owner": "worldbench",
             "repo": "awesome-ai-auto-research",
-            "stars": 587,
+            "stars": 586,
             "topics": [
               "agent",
               "agentic-ai",
@@ -3936,7 +3936,7 @@
             "open_issues": 17,
             "owner": "modelscope",
             "repo": "Awesome-Vibe-Research",
-            "stars": 478,
+            "stars": 479,
             "topics": []
           },
           "first_seen": "2026-10-20T20:36:16.454Z"
@@ -3967,7 +3967,7 @@
         {
           "node_type": "item",
           "title": "kael-odin/awesome-academic-research-skills",
-          "description": "🧩 ~229 每日更新的学术科研 Agent Skill 仓库排行榜（Claude Code / Codex / OpenCode），附 JSON 数据。",
+          "description": "🧩 ~287 每日更新的学术科研 Agent Skill 仓库排行榜（Claude Code / Codex / OpenCode），附 JSON 数据。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3976,11 +3976,11 @@
             "id": 1284605852,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T10:29:05Z",
+            "last_commit": "2026-11-30T11:40:54Z",
             "open_issues": 0,
             "owner": "kael-odin",
             "repo": "awesome-academic-research-skills",
-            "stars": 281,
+            "stars": 292,
             "topics": [
               "academic-research",
               "academic-writing",
@@ -4008,7 +4008,7 @@
         {
           "node_type": "item",
           "title": "MinhaoXiong/awesome-automated-research",
-          "description": "~127 自主研究系统精选清单。",
+          "description": "~129 自主研究系统精选清单。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4044,11 +4044,11 @@
             "id": 1200204014,
             "language": "Stata",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T12:14:14Z",
+            "last_commit": "2026-11-30T16:20:16Z",
             "open_issues": 2,
             "owner": "brycewang-stanford",
             "repo": "Auto-Empirical-Research-Skills",
-            "stars": 5198,
+            "stars": 5367,
             "topics": [
               "academic-research",
               "agent-skills",
@@ -4083,11 +4083,11 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:06:45Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-30T06:44:04Z",
+            "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 389,
+            "stars": 391,
             "topics": [
               "agent-native",
               "ai-agents",
@@ -4118,7 +4118,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:08:46.136Z",
+    "last_updated": "2026-12-01T07:43:29.451Z",
     "original_repository_info": {
       "archived": false,
       "description": "Free-Research-Crew (免费助研团): a crew of RA agents that co-writes CS & social-science papers with real experiments and data modeling, built on a curated hub of 6,000+ research skills. | 多智能体助研团队，协作完成计算机与社科论文。",
@@ -4126,11 +4126,11 @@
       "id": 1251648241,
       "language": "Python",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-29T12:19:53Z",
+      "last_commit": "2026-11-30T17:33:36Z",
       "open_issues": 0,
       "owner": "brycewang-stanford",
       "repo": "Free-Research-Crew",
-      "stars": 273,
+      "stars": 274,
       "topics": [
         "academic-research",
         "agent-skills",
@@ -4154,7 +4154,7 @@
         "social-science"
       ]
     },
-    "original_repository_sha": "f08bc79d6b9148d77ca623610abc5b6dd2890ec6",
+    "original_repository_sha": "c4cc5198ec040be0d77381f4e7689a6b2fde213d",
     "enhanced_repository": "enhansome/enhansome-Auto-Research-Skills",
     "enhanced_repository_description": null,
     "title": "Awesome Free Research Crew with stars"
